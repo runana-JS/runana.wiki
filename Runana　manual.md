@@ -1,2 +1,0 @@
-Runanaの使用説明書です。
-Runanaの開発経緯は、developmentに書いてあります。
