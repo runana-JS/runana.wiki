@@ -17,7 +17,7 @@ Pikariで作成した実行プログラムは、多くのプログラム言語�
 tだと容易であったことが挙げられる。図参照。※実際は、３つのボタンとjoystickは非表示。
 !https://user-images.githubusercontent.com/57605521/120576815-595a6b80-c45e-11eb-8d91-a41abc7cdbe1.png!
 　縦6個×横6個×高さ6層=216個の空間を作り、ここに４種類のCubeとedgeを配置する。
-
+!https://user-images.githubusercontent.com/57605521/120579192-0f738480-c462-11eb-987d-52d8fc5c0130.png!
 この図は、Viewモードを示したものである。マウス操作（あるいはタッチ操作）で全体を回転させ
 て、閲覧できる。
 
