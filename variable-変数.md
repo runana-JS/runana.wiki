@@ -9,5 +9,5 @@ RunanaはJavascriptで動作し、evalを利用しているので、変数もで
 　１　@変数名  
 　２　.変数名  
   
-runana_debugger.mod.js の中にある、parseVarで変換している。
+runana_debugger.mod.js の中にある、parseVarで変換している。  
 Javascriptのevalをdebug　modeは使用しているので、文字列や数値の取り扱いはこちらを参照してください。
